@@ -2,10 +2,6 @@
 
 Short introductory text here.
 
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 text | col2 text | col3 text |
-
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
