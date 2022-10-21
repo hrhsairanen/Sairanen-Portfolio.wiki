@@ -23,3 +23,9 @@ Short introductory text here.
 Welcome to the Sairanen-Portfolio wiki!
 
 [hrhsairanen@googlemail.com](mailto:hrhsairanen@googlemail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=3GDeqN4CjhQ">
+         <img src="https://img.youtube.com/vi/3GDeqN4CjhQ/0.jpg" style="width:100%;">
+      </a>
+</div>
