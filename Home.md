@@ -10,9 +10,15 @@ Short introductory text here.
 
 ![cat lying on the ground](https://github.com/hrhsairanen/Sairanen-Portfolio/blob/3bb2663b347507ea2d9b8f4710beff2685cf29ff/DSC01130.JPG)
 
-## Heading 2
+## Excellent Heading Here
 
-### Heading 3 
+# Table of Contents
+1. [Heading 1](#Heading-1)
+2. [Excellent Heading Here](##Excellent-Heading-Here)
+3. [This could work as a title of a chapter](###This-could-work-as-a-title-of-a-chapter)
+
+
+### This could work as a title of a chapter 
 
 Welcome to the Sairanen-Portfolio wiki!
 
