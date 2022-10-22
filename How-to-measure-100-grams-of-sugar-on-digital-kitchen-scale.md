@@ -1,6 +1,6 @@
 
-### Summary
-How to measure 100 grams of sugar on digital kitchen scale
+### How to measure 100 grams of sugar on digital kitchen scale
+You will now learn how to measure 100 grams of sugar on digital kitchen scale.
 
 ### Prerequisites
 - Digital kitchen scale
@@ -18,6 +18,8 @@ How to measure 100 grams of sugar on digital kitchen scale
 
 ### Result
 Now you have 100 grams of sugar in the small bowl.
+
+
 
 ### Example
 You can weigh other substances, such as flour, rice, or water, using a bowl. 
