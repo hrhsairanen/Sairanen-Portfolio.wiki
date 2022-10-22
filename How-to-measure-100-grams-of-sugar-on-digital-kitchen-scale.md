@@ -2,6 +2,8 @@
 ### How to measure 100 grams of sugar on digital kitchen scale
 You will now learn how to measure 100 grams of sugar on digital kitchen scale.
 
+![digital kitchen scale mockup with lemons]()
+
 ### Prerequisites
 - Digital kitchen scale
 
