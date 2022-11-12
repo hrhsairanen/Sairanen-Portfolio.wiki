@@ -31,3 +31,5 @@ Now watch this wonderful video:
          <img src="https://img.youtube.com/vi/3GDeqN4CjhQ/0.jpg" style="width:100%;">
       </a>
 </div>
+
+And finally, learn some tips on localizing your website.
