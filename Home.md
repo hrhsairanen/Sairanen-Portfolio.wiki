@@ -33,3 +33,5 @@ Now watch this wonderful video:
 </div>
 
 And finally, learn some tips on localizing your website.
+
+![tips on localizing](https://github.com/hrhsairanen/Sairanen-Portfolio/blob/1dea2afb541b599397d0c89b7161267c5bcf5e04/Tips%20on%20Localizing%20Your%20Website.png)
