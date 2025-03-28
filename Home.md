@@ -1,8 +1,8 @@
 # Table of Contents
 1. [Main heading](#main-heading)
-2. [Excellent Heading Here](##Excellent-Heading-Here)
-3. [This could work as a title of a chapter](###This-could-work-as-a-title-of-a-chapter)
-4. [Last but not least](###last-but-not-least)
+2. [Excellent Heading Here](#Excellent-Heading-Here)
+3. [This could work as a title of a chapter](#This-could-work-as-a-title-of-a-chapter)
+4. [Last but not least](#Last-but-not-least)
 
 
 # Main Heading
