@@ -1,4 +1,4 @@
-# Heading 1
+# Main Heading
 
 Short introductory text here.
 
