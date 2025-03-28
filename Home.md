@@ -13,7 +13,7 @@ Short introductory text here.
 ## Excellent Heading Here
 
 # Table of Contents
-1. [Heading 1](#Heading-1)
+1. [Heading 1](#main-heading)
 2. [Excellent Heading Here](##Excellent-Heading-Here)
 3. [This could work as a title of a chapter](###This-could-work-as-a-title-of-a-chapter)
 
