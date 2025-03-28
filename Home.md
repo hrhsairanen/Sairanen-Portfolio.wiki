@@ -1,3 +1,9 @@
+# Table of Contents
+1. [Main heading](#main-heading)
+2. [Excellent Heading Here](##Excellent-Heading-Here)
+3. [This could work as a title of a chapter](###This-could-work-as-a-title-of-a-chapter)
+
+
 # Main Heading
 
 Short introductory text here.
@@ -12,10 +18,7 @@ Short introductory text here.
 
 ## Excellent Heading Here
 
-# Table of Contents
-1. [Main heading](#main-heading)
-2. [Excellent Heading Here](##Excellent-Heading-Here)
-3. [This could work as a title of a chapter](###This-could-work-as-a-title-of-a-chapter)
+Some great content for all.
 
 
 ### This could work as a title of a chapter 
@@ -31,6 +34,8 @@ Now watch this wonderful video:
          <img src="https://img.youtube.com/vi/3GDeqN4CjhQ/0.jpg" style="width:100%;">
       </a>
 </div>
+
+### Last but not least
 
 And finally, learn some tips on localizing your website.
 
